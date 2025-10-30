@@ -68,12 +68,12 @@ const Testimonials = () => {
   return (
     <div className="py-[5rem]">
       <div className="wrapper flex flex-col items-center gap-5">
-        <SubHeading heading="Our Testimonials" />
+        <SubHeading heading="Client Stories" />
         <h2
           className="heading-2 max-w-[60rem] mx-auto text-black/80 dark:text-white mb-2 text-center"
           data-aos="fade-up"
         >
-          What They Say About Us
+          What our partners say
         </h2>
         <div className="flex items-center gap-4 w-full">
           <div data-aos="fade-up">

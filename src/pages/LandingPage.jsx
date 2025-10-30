@@ -1,5 +1,5 @@
 import React, { lazy } from "react";
-import bannerImg from "../assets/images/banner.webp";
+// import bannerImg from "../assets/images/banner.webp";
 import SubHeading from "../components/SubHeading";
 import { appDevelopmentServices, webDevelopmentServices } from "../constant";
 import TrustWorthySection from "../components/TrustWorthySection";
@@ -60,20 +60,13 @@ const LandingPage = ({ page }) => {
           data-aos="fade-up"
           className="wrapper text-center flex flex-col gap-5 justify-center items-center h-full relative z-10"
         >
-          <p className="text-xl text-white/70">
-            Welcome to{" "}
-            <span className="text-primary font-semibold">
-              Akny Labs
-            </span>
-          </p>
+          <p className="text-xl text-white/80">Partner for momentum</p>
           <h1 className="heading-1 text-stroke">
             {isWebLanding
-              ? "Crafting High-Performance Websites that Drive Results"
-              : "Innovation-Driven App Development Services"}
+              ? "Web experiences that are fast, accessible, and conversion‑ready"
+              : "Mobile products users love—and teams can ship reliably"}
           </h1>
-          <p className="sub-heading !text-white/70">
-            AI Meets Integrity - Empowering Innovation with Intelligence
-          </p>
+          <p className="sub-heading !text-white/80">Strategy. Design. Engineering. Delivered with integrity.</p>
         </div>
       </section>
       <section id="about" className="wrapper pt-[3rem] text-secondary dark:text-white bg-[#f1f1f1] dark:bg-secondary">
@@ -110,14 +103,12 @@ const LandingPage = ({ page }) => {
                 />
               </div>
               <h2 className="heading-2 max-w-[60rem] mx-auto">
-                {isWebLanding
-                  ? "Innovative Web Development Solutions for Modern Brands"
-                  : "Your Ideas, Perfectly Engineered into Apps"}
+                {isWebLanding ? "Make every millisecond count" : "From concept to store, without the chaos"}
               </h2>
               <p className="desc">
                 {isWebLanding
-                  ? "Our approach to web development combines innovation with technical expertise. We deliver websites that capture your brand’s essence while delivering a seamless experience across all devices, helping you connect with users and drive growth."
-                  : "We believe every idea has the potential to become a powerful digital experience. Our development team specializes in turning visions into functional, engaging, and scalable apps—optimized to meet the needs of your users and deliver real results."}
+                  ? "We build web platforms that load fast, feel fluid, and scale cleanly. Design systems, accessibility, and performance budgets are part of the plan—not an afterthought."
+                  : "We craft mobile apps with crisp UX, reliable offline behavior, and a stable release pipeline. From discovery to analytics, we ship features with confidence."}
               </p>
             </div>
           </div>
@@ -135,11 +126,8 @@ const LandingPage = ({ page }) => {
               : "App Development Services"
           }
         />
-        <h2
-          data-aos="fade-up"
-          className="heading-2 max-w-[60rem] mx-auto text-center"
-        >
-          Enhancing Brands with Engaging Web Experiences
+        <h2 data-aos="fade-up" className="heading-2 max-w-[60rem] mx-auto text-center">
+          {isWebLanding ? "Capabilities for modern web teams" : "Capabilities for modern app teams"}
         </h2>
         <div className="mt-5 grid sm:grid-cols-2 gap-6">
           {services.map((service) => (

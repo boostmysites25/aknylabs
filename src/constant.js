@@ -3,6 +3,8 @@ import AboutUs from "./pages/AboutUs";
 import ContactUs from "./pages/ContactUs";
 import Home from "./pages/Home";
 import Services from "./pages/Services";
+import PortfolioPage from "./pages/PortfolioPage";
+import Blog from "./pages/Blog";
 
 export { logoImg };
 
@@ -23,13 +25,23 @@ export const routes = [
   },
   {
     path: "/about-us",
-    name: "About Us",
+    name: "About",
     element: <AboutUs />,
   },
   {
     path: "/services",
     name: "Services",
     element: <Services />,
+  },
+  {
+    path: "/portfolio",
+    name: "Portfolio",
+    element: <PortfolioPage />,
+  },
+  {
+    path: "/blog",
+    name: "Blog",
+    element: <Blog />,
   },
   {
     path: "/contact-us",
@@ -45,28 +57,28 @@ export const webDevelopmentServices = [
     title: "E-commerence Websites",
     icon: require("./assets/images/icons/online-shopping.png"),
     description:
-      "Empowering your online business with tailored ecommerce solutions. Our platforms boost customer engagement, streamline operations, and drive revenue growth. ",
+      "Custom storefronts engineered for speed, conversion, and effortless operations—so you can focus on growth.",
   },
   {
     id: 2,
     title: "Social Media Websites",
     icon: require("./assets/images/icons/socialmedia.png"),
     description:
-      "Get custom social media websites that captivate and engage your audience, driving growth and brand loyalty effortlessly",
+      "Community-first platforms that spark engagement and keep conversations moving—safely and at scale.",
   },
   {
     id: 3,
     title: "Landing Websites",
     icon: require("./assets/images/icons/landing-page.png"),
     description:
-      " Creating high-converting landing pages that capture attention and drive action. Tailored designs that showcase your brand’s message and maximize conversions.",
+      "High-converting pages built to tell a clear story, remove friction, and drive action.",
   },
   {
     id: 4,
     title: "Custom Websites",
     icon: require("./assets/images/icons/software-development.png"),
     description:
-      "Delivering tailor-made websites designed to meet your unique business needs. Our solutions blend creativity and functionality for an exceptional online experience.",
+      "Tailored web experiences that marry delightful UX with resilient, future-ready architecture.",
   },
 ];
 
@@ -77,28 +89,28 @@ export const appDevelopmentServices = [
     title: "iOS App Development",
     icon: require("./assets/images/icons/ios-development.png"),
     description:
-      "Our skilled developers work with both Swift and Objective-C to build robust and efficient apps. We optimize your app for performance, speed, and responsiveness.",
+      "Swift-native apps crafted for performance, polish, and seamless App Store releases.",
   },
   {
     id: 2,
     title: "Android App Development",
     icon: require("./assets/images/icons/android-development.png"),
     description:
-      "We design and develop tailor-made Android apps that align with your vision and business goals.Proficient in both Java and Kotlin, we build robust and efficient apps.",
+      "Kotlin-powered Android products optimized for stability, reach, and rapid iteration.",
   },
   {
     id: 3,
     title: "Flutter App Development",
     icon: require("./assets/images/icons/flutter-development.png"),
     description:
-      "Flutter allows you to build apps for both iOS and Android using a single codebase. While Flutter's default web app architecture presents challenges, we can overcome them with smart strategies. ",
+      "Single codebase. Native feel. Faster launches across iOS and Android with Flutter.",
   },
   {
     id: 4,
     title: "Hybrid App Development",
     icon: require("./assets/images/icons/hybrid-app-development.png"),
     description:
-      "We build feature-rich hybrid apps tailored to your business needs. We create mobile-friendly apps that work seamlessly across iOS and Android devices.",
+      "Cost‑efficient hybrid apps that deliver near‑native UX without sacrificing speed.",
   },
 ];
 
@@ -137,21 +149,21 @@ export const testimonials = [
     name: "John Doe",
     position: "CEO of Innovative Tech Corp",
     img: require("./assets/images/testimonial1.png"),
-    desc: "“Partnering with Akny Labs has been nothing short of a revelation for our organization. Their unwavering commitment to ethical AI has not only streamlined our operations but has also resonated deeply with our core values”",
+    desc: "“Akny Labs shipped a production-ready solution faster than any partner we’ve worked with—transparent, thoughtful, and technically superb.”",
   },
   {
     id: 2,
     name: "Sarah Jardin",
     position: "Director of Operations at Green Future Ltd",
     img: require("./assets/images/testimonial2.png"),
-    desc: "“The exceptional team at Akny Labs took the time to thoroughly understand our unique challenges and crafted bespoke solutions that far exceeded our expectations.”",
+    desc: "“They translated a complex roadmap into simple milestones and delivered exactly when they said they would.”",
   },
   {
     id: 3,
     name: "Velicia Jamez",
     position: "CTO of Health Innovations Group",
     img: require("./assets/images/testimonial3.png"),
-    desc: "“Akny Labs stands at the forefront of ethical artificial intelligence. Their invaluable insights and expertise have been instrumental as we navigate the intricate landscape of implementing AI technologies within our business.”",
+    desc: "“Reliable, principled, and pragmatic—Akny Labs is our go‑to for AI and platform work.”",
   },
 ];
 
@@ -161,82 +173,82 @@ export const allServices = [
     id: 1,
     title: "Web Development",
     description:
-      "Our full-stack development services provide end-to-end solutions, combining front-end and back-end expertise for a future-proof digital presence.",
+      "Modern websites and web apps engineered for speed, accessibility, and conversion.",
     iconKey: "webdev",
     detailContent:
-      "In today's interconnected world, website applications have become an integral part of our daily lives. From e-commerce platforms to social media networks, from educational resources to government services, these digital tools have revolutionized the way we interact, communicate, and conduct business. The development of website applications is a complex process that involves a blend of creativity, technical expertise, and a deep understanding of user needs. \n\n At the core of website application development lies the interplay of front-end and back-end development. The front-end, or client-side, is what the user sees and interacts with. It encompasses the design, layout, and functionality of the website's interface. Popular front-end technologies include HTML, CSS, and JavaScript frameworks like React, Angular, and Vue.js. These tools enable developers to create visually appealing and intuitive user experiences.",
+      "We design and build high‑performance web platforms that look beautiful and move fast. From marketing sites to complex product experiences, we focus on clean architecture, maintainable code, and measurable outcomes. SEO, accessibility, and performance come baked in—so you launch confidently and scale with ease.",
   },
   {
     id: 2,
     title: "Mobile App Development",
     description:
-      "Achieve Mobile Supremacy through Custom App Development Solutions that Combine User- Centric Design, Seamless Functionality, and Sustainable Business Growth.",
+      "App strategy, design, and development—built for retention, reliability, and scale.",
     iconKey: "appdev",
     detailContent:
-      "One of the key differences between mobile and web app development is the platform-specific nature of mobile apps. While web apps can be accessed on any device with a web browser, mobile apps are designed for specific platforms, such as iOS and Android. This necessitates developing separate versions for each platform, often using different programming languages and development environments.\n\nPerformance is another critical factor in mobile app development. With limited processing power and battery life, mobile devices demand optimized apps that run smoothly and efficiently. Developers must carefully consider factors such as memory usage, network connectivity, and power consumption to ensure a positive user experience.",
+      "Whether native or cross‑platform, we craft mobile apps that users keep returning to. We partner from product definition to store launch, ensuring smooth onboarding, near‑instant load times, and robust analytics. Expect crisp UX, offline resilience, and a CI/CD pipeline that keeps releases predictable.",
   },
   {
     id: 3,
     title: "Cloud Migration Services",
     description:
-      "Seamlessly transition your business to the cloud with expert migration strategies that minimize risk and maximize performance.",
+      "Move to the cloud with confidence—faster, safer, and cost‑aware.",
     iconKey: "cloud",
     detailContent:
-      "One of the primary drivers of cloud migration is the need for scalability. Traditional on-premises infrastructure can be inflexible, making it difficult to accommodate rapid growth or fluctuating workloads. Cloud platforms, on the other hand, offer virtually unlimited scalability, allowing businesses to easily adjust their resources to meet changing demands. This flexibility can significantly reduce costs and improve operational efficiency.\n\nCost-effectiveness is another compelling reason for organizations to consider cloud migration. Cloud providers often offer pay-as-you-go pricing models, which can result in significant cost savings compared to the upfront investments required for on-premises infrastructure. Additionally, cloud platforms can help reduce IT operational costs by automating routine tasks and eliminating the need for on-premises data centers.",
+      "We assess your current state, map the landing zone, and migrate with minimal disruption. Rightsized compute, automated backups, observability, and guardrails are standard. The result: better reliability, simpler ops, and a lower total cost of ownership.",
   },
   {
     id: 4,
     title: "AI Development",
     description:
-      "Unlock Next-Gen Customer Experience with Expertly Crafted Conversational AI ",
+      "Responsible AI solutions that are explainable, useful, and secure.",
     iconKey: "ai",
     detailContent:
-      "At the heart of AI development is the creation of algorithms and models that enable machines to learn from data and improve their performance over time. Machine learning, a subset of AI, involves training algorithms on large datasets to recognize patterns, make predictions, and automate tasks. Deep learning, a more advanced form of machine learning, utilizes artificial neural networks to process complex data and learn from it.\n\nAI development has a wide range of applications across various domains. In healthcare, AI is being used to diagnose diseases, develop new treatments, and personalize patient care. In finance, AI-powered systems are used for fraud detection, risk assessment, and algorithmic trading. In manufacturing, AI is driving automation, improving efficiency, and enhancing product quality.",
+      "From ML prototypes to production‑grade systems, we build AI that earns trust. Use cases include personalization, forecasting, automation, and assistants—implemented with rigorous evaluation, data governance, and human‑in‑the‑loop design.",
   },
   {
     id: 5,
     title: "Data Science Services",
     description:
-      "Accelerate Business Growth and Unlock New Revenue Streams with Our Expert Data Science Solutions.",
+      "Turn raw data into decisions with robust pipelines and clear insights.",
     iconKey: "datascience",
     detailContent:
-      "At the core of data science services lies the ability to collect, clean, and prepare data for analysis. Data scientists employ a variety of techniques to ensure data quality and reliability, including data cleansing, normalization, and feature engineering. Once the data is prepared, it can be subjected to statistical analysis, machine learning algorithms, and other data mining techniques to uncover meaningful patterns and trends.\n\nOne of the key benefits of data science services is the ability to make data-driven decisions. By analyzing vast amounts of data, businesses can gain valuable insights into customer behavior, market trends, and operational efficiency. Data science services also play a crucial role in driving innovation. By leveraging advanced analytics techniques, businesses can develop new products and services, identify emerging opportunities, and stay ahead of the competition. Additionally, data science can be used to create predictive models that can forecast future trends and anticipate risks.",
+      "We build end‑to‑end analytics: ingestion, modeling, dashboards, and experimentation. Expect trustworthy metrics, clear visualizations, and a culture of testing—so teams can act with confidence.",
   },
   {
     id: 6,
     title: "IT Consulting & Strategy",
     description:
-      "Connect IT and Business for Unparalleled Success with Our Expert Consulting, Aligning IT Infrastructure with Business Goals.",
+      "Pragmatic guidance to align tech investments with outcomes that matter.",
     iconKey: "itconsulting",
     detailContent:
-      "One of the primary roles of IT consulting firms is to help businesses align their IT strategies with their overall business objectives. By conducting thorough assessments and analyses, consultants can identify areas for improvement and recommend solutions that optimize efficiency, reduce costs, and enhance competitiveness. This may involve implementing new technologies, upgrading existing systems, or restructuring IT operations.\n\nIT consulting firms also play a vital role in addressing the security challenges faced by businesses today. In an increasingly interconnected world, protecting sensitive data from cyber threats is crucial. Consultants can help organizations assess their security vulnerabilities, implement robust security measures, and develop incident response plans to minimize the impact of potential breaches.",
+      "We audit, plan, and de‑risk. Architecture reviews, platform choices, security posture, and org design—turned into an execution plan your team can rally behind.",
   },
   {
     id: 7,
     title: "Chatbot Development",
     description:
-      "Chatbots to Re-define Customer Interaction, Drive Revenue, and Future-Proof Your Business.",
+      "Conversational experiences that resolve issues quickly and feel human.",
     iconKey: "chatbot",
     detailContent:
-      "Chatbots are powered by natural language processing (NLP), a field of artificial intelligence that enables machines to understand and interpret human language. NLP techniques allow chatbots to process and analyze text, extract meaning, and generate appropriate responses. This capability has led to the development of chatbots that can engage in meaningful conversations, answer questions, and even provide personalized recommendations.\n\nOne of the primary benefits of chatbots is their ability to improve customer service. By automating routine tasks and providing immediate responses to customer inquiries, chatbots can reduce wait times, enhance customer satisfaction, and free up human agents to handle more complex issues. Additionally, chatbots can be used to collect customer feedback and insights, helping businesses to identify areas for improvement and tailor their offerings to meet customer needs.",
+      "We design helpful, on‑brand assistants for support, onboarding, and sales. Integrated with your stack, measured with the right metrics, and built with safeguards to avoid unwanted behavior.",
   },
   {
     id: 8,
     title: "Data Analytics & Business Intelligence",
     description:
-      "Our cutting-edge analytics and Business Intelligence capabilities distil complex data in to clear, actionable insights.",
+      "The right dashboards—and the right definitions—so teams move in the same direction.",
     iconKey: "dataanalytics",
     detailContent:
-      "Data analytics involves the process of examining data to uncover patterns, trends, and insights. It encompasses a wide range of techniques, including statistical analysis, machine learning, and data mining. By applying these methods to large datasets, organizations can extract valuable information that can be used to inform decision-making.\n\nBusiness intelligence, on the other hand, focuses on providing actionable insights to support strategic decision-making. BI tools and platforms enable organizations to collect, store, and analyze data from various sources, transforming raw data into meaningful information that can be easily understood and visualized.",
+      "We connect sources, model data, and deliver BI that people actually use. Clear KPIs, intuitive reports, and governance that sticks.",
   },
   {
     id: 9,
     title: "Natural Language Processing (NLP)",
     description:
-      "Our advanced NLP capabilities empower applications to decipher, analyze, and respond to human language.",
+      "Language understanding for classification, extraction, and automation—done responsibly.",
     iconKey: "nlp",
     detailContent:
-      "NLP has a wide range of applications across various domains. In customer service, chatbots and virtual assistants powered by NLP can provide immediate responses to customer inquiries and automate routine tasks. In healthcare, NLP can be used to analyze medical records, extract information from clinical notes, and assist in drug discovery. In the legal field, NLP can be used to automate document review, extract key information from legal contracts, and provide legal research assistance.\n\nAs NLP technology continues to advance, we can expect to see even more innovative applications emerging. For example, NLP-powered systems could be used to create intelligent personal assistants that can understand our needs and preferences, or to develop more accurate and natural-sounding language translation tools.However, the development of NLP is not without its challenges. Issues such as bias, privacy, and ethical considerations must be carefully addressed.",
+      "We apply NLP to real workflows—routing, summarization, extraction, search—while addressing bias, privacy, and monitoring from day one.",
   },
 ];
 

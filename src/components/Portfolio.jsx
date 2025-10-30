@@ -9,17 +9,19 @@ const Portfolio = ({ page }) => {
     portfolioList = webPortfolio;
   } else if (page === "app-development") {
     portfolioList = appPortfolio;
+  } else if (page === "full") {
+    portfolioList = webPortfolio.concat(appPortfolio);
   } else {
     portfolioList = webPortfolio.slice(0, 3).concat(appPortfolio.slice(0, 3));
   }
   return (
     <div className="py-[5rem] wrapper flex flex-col items-center gap-5">
-      <SubHeading heading="Our Portfolio" />
+      <SubHeading heading="Selected Work" />
       <h2
         data-aos="fade-up"
         className="heading-2 max-w-[60rem] mx-auto text-center dark:text-white"
       >
-        Work Speaks Volumes: Discover Our Projects
+        A few outcomes we’re proud of
       </h2>
       <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-7 max-w-5xl mx-auto mt-5">
         {portfolioList.map(({ img, id, title }) => (

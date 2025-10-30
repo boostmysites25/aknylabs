@@ -29,9 +29,7 @@ const WebsiteFooter = () => {
             alt="logo"
           />
           <p className="desc text-sm max-w-[22rem] mt-3">
-            Our innovative solutions are designed not just to meet the demands
-            of today but to anticipate the challenges of tomorrow, ensuring that
-            your business stays ahead of the curve.
+            We design and ship modern software and AI with clarity, craft, and care—so your business moves faster with fewer surprises.
           </p>
           <div className="flex items-center gap-3 mt-5">
             <Link

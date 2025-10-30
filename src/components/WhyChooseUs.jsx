@@ -11,14 +11,14 @@ import TransparentReliableIcon from "./icons/TransparentReliableIcon";
 import InnovativeIcon from "./icons/InnovativeIcon";
 
 const content = [
-  { icon: ProvenExpertiseIcon, title: "Proven Expertise" },
-  { icon: TimeEfficientIcon, title: "Affordable & Time Efficient" },
-  { icon: ClientCentricIcon, title: "Client-Centric Approach" },
-  { icon: QualityIcon, title: "Commitment to Quality" },
-  { icon: EndToEndIcon, title: "End-to-End Solutions" },
-  { icon: SupportIcon, title: "Dedicated Support" },
-  { icon: TransparentReliableIcon, title: "Transparent and Reliable" },
-  { icon: InnovativeIcon, title: "Innovative Problem Solvers" },
+  { icon: ProvenExpertiseIcon, title: "Battle‑tested delivery" },
+  { icon: TimeEfficientIcon, title: "On‑time, on‑budget" },
+  { icon: ClientCentricIcon, title: "Built around your users" },
+  { icon: QualityIcon, title: "Quality without compromise" },
+  { icon: EndToEndIcon, title: "End‑to‑end ownership" },
+  { icon: SupportIcon, title: "Support that scales" },
+  { icon: TransparentReliableIcon, title: "Radical transparency" },
+  { icon: InnovativeIcon, title: "Inventive by default" },
 ];
 
 const WhyChooseUs = () => {

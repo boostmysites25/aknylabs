@@ -9,7 +9,7 @@ const ThemeToggle = ({ className = "" }) => {
       type="button"
       aria-label="Toggle color theme"
       onClick={toggleTheme}
-      className={`group inline-flex items-center justify-center rounded-full border border-white/20 dark:border-white/20 border-secondary/20 p-2 transition-colors hover:bg-white/10 dark:hover:bg-white/10 ${className}`}
+      className={`group inline-flex items-center justify-center rounded-full border dark:border-white/20 border-secondary/20 p-2 transition-colors hover:bg-white/10 dark:hover:bg-white/10 ${className}`}
     >
       {isDark ? (
         // Sun icon

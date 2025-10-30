@@ -32,10 +32,9 @@ const ThankYou = () => {
           </div>
         </div>
         <div className="wrapper flex flex-col items-center justify-center h-full">
-          <h1 className="heading-1">Thank You</h1>
+          <h1 className="heading-1">Thank you</h1>
           <p className="text-center text-gray-200 text-sm md:text-base text-balance">
-            Thanks for contacting us, one of our associates will get in touch
-            with you soon!
+            We’ve received your message. Our team will be in touch shortly.
           </p>
           <Link
             to={"/"}
@@ -57,9 +56,7 @@ const ThankYou = () => {
               alt="logo"
             />
             <p className="desc text-sm max-w-[22rem] mt-3">
-              Our innovative solutions are designed not just to meet the demands
-              of today but to anticipate the challenges of tomorrow, ensuring
-              that your business stays ahead of the curve.
+              We design and ship modern software and AI with clarity, craft, and care—so your business moves faster with fewer surprises.
             </p>
             <div className="flex items-center gap-3 mt-5">
               <Link

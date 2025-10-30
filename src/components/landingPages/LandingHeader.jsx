@@ -91,11 +91,9 @@ const LandingHeader = () => {
           direction="right"
           className="py-4 px-10 z-10"
         >
-          <div className="mb-6 flex items-center justify-end pr-[.7rem] py-[.4rem]">
-            <button
-              onClick={() => setIsOpen(false)}
-              className="text-white text-[2.2rem]"
-            >
+          <div className="mb-6 flex items-center justify-between pr-[.7rem] py-[.4rem]">
+            <ThemeToggle className="w-fit" />
+            <button onClick={() => setIsOpen(false)} className="text-[2.2rem]">
               <X size={35} />
             </button>
           </div>
@@ -114,7 +112,6 @@ const LandingHeader = () => {
                 {name}
               </Link>
             ))}
-            <ThemeToggle />
           </div>
         </Drawer>
         <button

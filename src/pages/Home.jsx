@@ -1,6 +1,6 @@
 import React from "react";
 // Removed static PNG icons in favor of SVG components
-import bannerImg from "../assets/images/banner.webp";
+// import bannerImg from "../assets/images/banner.webp";
 import aboutImg from "../assets/images/aboutus-img3.webp";
 import { Link } from "react-router-dom";
 import SubHeading from "../components/SubHeading";
@@ -60,11 +60,9 @@ const Home = () => {
           data-aos="fade-up"
           className="wrapper text-center flex flex-col gap-5 justify-center items-center h-full relative z-10"
         >
-          <p className="sub-heading !text-white/70">Welcome to</p>
+          <p className="sub-heading !text-white/80">Building the future, responsibly</p>
           <h1 className="heading text-stroke">Akny Labs</h1>
-          <p className="sub-heading !text-white/70">
-            AI Meets Integrity - Empowering Innovation with Intelligence
-          </p>
+          <p className="sub-heading !text-white/80">Modern software. Responsible AI. Real business outcomes.</p>
         </div>
       </section>
       <div
@@ -82,9 +80,7 @@ const Home = () => {
               Mobile App Development
             </p>
           </div>
-          <p className="desc">
-            Achieve Mobile Supremacy through Custom App Development Solutions
-          </p>
+          <p className="desc">Design, ship, and scale apps that users keep on their home screen.</p>
         </div>
         <div className="bg-[#f1f1f1] dark:bg-secondary rounded-lg p-5 border border-white/40">
           <div className="flex items-center gap-3 mb-4">
@@ -97,10 +93,7 @@ const Home = () => {
               IT Consulting & Strategy
             </p>
           </div>
-          <p className="desc">
-            Connect IT and Business for Unparalleled Success with Our Expert
-            Consulting, Aligning IT and Growth
-          </p>
+          <p className="desc">Align technology with strategy to unlock momentum and reduce risk.</p>
         </div>
         <div className="bg-[#f1f1f1] dark:bg-secondary rounded-lg p-5 border border-white/40">
           <div className="flex items-center gap-3 mb-4">
@@ -111,9 +104,7 @@ const Home = () => {
             />
             <p className="text-lg leading-tight font-medium dark:text-white">Web Development</p>
           </div>
-          <p className="desc">
-            Our full-stack development services provideend - to -end solutions
-          </p>
+          <p className="desc">High‑performance web platforms built for speed, security, and growth.</p>
         </div>
       </div>
       <section className="wrapper py-[3rem] text-secondary dark:text-white bg-[#f1f1f1] dark:bg-secondary">
@@ -147,22 +138,12 @@ const Home = () => {
                   alt=""
                 />
               </div>
-              <h2 className="heading-2 max-w-[60rem] mx-auto">
-                Transforming Visions into Reality
-              </h2>
+              <h2 className="heading-2 max-w-[60rem] mx-auto">From idea to impact, responsibly</h2>
               <p className="desc">
-                At <b>Akny Labs</b>, we leverage the transformative power of
-                artificial intelligence to catalyze remarkable change across
-                industries. Our unwavering commitment to transparency and
-                reliability is what truly sets us apart in a crowded market
-                place .We empower organizations with cutting-edge AI
-                technologies that elevate data-driven insights, streamline
-                complex processes, and ignite strategic growth.
+                We build modern software and ethical AI systems that create real business value—faster. Our teams combine clear strategy, crisp engineering, and thoughtful design to deliver reliable products that scale without surprises.
                 <br />
                 <br />
-                Our innovative solutions are designed not just to meet the
-                demands of today but to anticipate the challenges of tomorrow,
-                ensuring that your business stays ahead of the curve.
+                With transparency at the core, we help you simplify complexity, accelerate roadmaps, and turn ambitious visions into measurable outcomes.
               </p>
             </div>
             <div className="w-fit mt-4 justify-center lg:justify-start">
